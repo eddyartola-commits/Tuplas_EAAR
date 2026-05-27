@@ -1,0 +1,22 @@
+#EAAR
+#Tuplas en Python
+
+import pyfiglet
+
+
+titulo = pyfiglet.figlet_format("INTELAF")
+
+from colorama import init, Fore, Style
+init()
+print(Fore.BLUE+ titulo + Style.RESET_ALL)
+print(Fore.RED)
+
+#Creamos una tupla de tuplas
+productos = (("📺 Televisor", 1500), ("📱TABLET", 1000), ("🖱️ Mouse", 150), ("💻 Monitor", 2000))
+
+#Mostrar Titulo
+print("\n Lista de productos tecnológicos disponibles:")
+
+for producto, precio in productos:
+# Imprimimos cada producto
+    print(f"- {producto}: Q{precio}")
